@@ -1,7 +1,7 @@
     id	matengo_sentence	gloss	translation_sw	translation_en	speaker	notes
-    001	mwana jujenda kusoko		mtoto anaenda sokoni	the child is going to the market	father	
+    001	mwana jujenda kusoko	mw-ana	mtoto anaenda sokoni	the child is going to the market	father	
     002	mwana jukula kilebi		mtoto anakula chakula	the child is eating food	father	
-    003	bana akula kilebi		watoto wanakula chakula	children are eating food	father	
+    003	bana akula kilebi	b-ana	watoto wanakula chakula	children are eating food	father	
     004	bana ngase akula kilebi		watoto hawali chakula	the children are not eating food	father	
     005	mwana ngase jukula kilebi		mtoto hali chakula	the child is not eating food	father	
     006	bana ba kuliki kilebi		watoto walikula chakula	the children ate food	father	
@@ -71,4 +71,5 @@
 071	mwana ngase jujenda kusoko		mtoto haendi sokoni	child is not going to the market	father	
 072	bana bapiti kusoko		watoto walienda sokoni	children went to the market	father	
 073	mwana jwa piti kusoko		mtoto alienda sokoni	child went to the market	father	
+
 
